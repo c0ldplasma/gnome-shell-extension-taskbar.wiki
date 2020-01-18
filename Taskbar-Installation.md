@@ -56,7 +56,7 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `wget -O /tmp/taskbar.zip "https://extensions.gnome.org/extension-data/TaskBarc0ldplasma.v1.shell-extension.zip"`    
 
-2. Extract the zip file to the new folder TaskBar@zpydr in the extensions directory.    
+2. Extract the zip file to the new folder TaskBar@c0ldplasma in the extensions directory.    
 _Terminal_:    
 `mkdir -p "$HOME/.local/share/gnome-shell/extensions/TaskBar@c0ldplasma/"`    
 `unzip /tmp/taskbar.zip -d "$HOME/.local/share/gnome-shell/extensions/TaskBar@c0ldplasma/"`    
