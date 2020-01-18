@@ -23,8 +23,7 @@ _Or Systemwide_:
 ├── lib.js    
 ├── LICENSE    
 ├── metadata.json    
-├── prefs.js    
-├── README    
+├── prefs.js      
 ├── README.md    
 ├── stylesheet.css    
 ├── TaskBar.pot    
