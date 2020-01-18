@@ -38,7 +38,7 @@ _Or Systemwide_:
 [GitHub](#github) 
 ***    
     
-### [GNOME Shell Extensions](https://extensions.gnome.org/extension/584/taskbar/)    
+### [GNOME Shell Extensions](https://extensions.gnome.org/extension/2506/taskbar-updated/)    
 ##### Install TaskBar Version 58    
 This installs TaskBar for the local user.    
 Make sure that the "GNOME Shell Integration" plugin (gnome-shell-browser-plugin) is installed and enabled in your browser preferences.    
