@@ -19,10 +19,10 @@ Wayland: Make sure to save your work, then log out and log back in.
 ***      
       
 **Access the TaskBar Settings window:**      
-Right-click the TaskBar Desktop Button ![](https://github.com/zpydr/gnome-shell-extension-taskbar/blob/master/images/desktop-button-default.png) (This can be turned on/off at the Buttons Tab).      
+Right-click the TaskBar Desktop Button ![](https://github.com/c0ldplasma/gnome-shell-extension-taskbar/blob/master/images/desktop-button-default.png) (This can be turned on/off at the Buttons Tab).      
       
 **or** Open a [Terminal](https://help.ubuntu.com/community/UsingTheTerminal) and paste:      
-`gnome-shell-extension-prefs TaskBar@zpydr`      
+`gnome-shell-extension-prefs TaskBar@c0ldplasma`      
       
 **or** Open [GNOME Tweak Tool](https://wiki.gnome.org/Apps/GnomeTweakTool/) (Advanced Settings), click on Extensions in the sidebar and then click the gearwheel button next to TaskBar. gnome-tweak-tool might not be pre-installed on your OS.      
       
@@ -45,7 +45,7 @@ Import:
 ***      
       
 ### TaskBar Settings Overview Tab      
-![TaskBar Settings Overview Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_overview.png)      
+![TaskBar Settings Overview Tab](https://github.com/c0ldplasma/gnome-shell-extension-taskbar-content/blob/master/screenshot_overview.png)      
       
 **Tasks** Default: ON      
 Adds buttons, one for each window ('Task'), to the TaskBar container on the top panel.        
@@ -97,7 +97,7 @@ Additional settings at the 'Panels' tab.
 ***      
       
 ### TaskBar Settings Panels Tab      
-![TaskBar Settings Panels Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_panels.png)      
+![TaskBar Settings Panels Tab](https://github.com/c0ldplasma/gnome-shell-extension-taskbar-content/blob/master/screenshot_panels.png)      
       
 **Align TaskBar**      
 Description.      
@@ -124,7 +124,7 @@ Description.
 ***      
       
 ### TaskBar Settings Tasks (I) Tab      
-![TaskBar Settings Tasks (I) Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_tasks1.png)      
+![TaskBar Settings Tasks (I) Tab](https://github.com/c0ldplasma/gnome-shell-extension-taskbar-content/blob/master/screenshot_tasks1.png)      
       
 **Tasks on All Workspaces** Default: OFF      
 Description.      
@@ -154,7 +154,7 @@ Description.
 ***      
       
 ### TaskBar Settings Tasks (II) Tab      
-![TaskBar Settings Tasks (II) Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_tasks2.png)      
+![TaskBar Settings Tasks (II) Tab](https://github.com/c0ldplasma/gnome-shell-extension-taskbar-content/blob/master/screenshot_tasks2.png)      
       
 **Scroll Tasks** Default: OFF      
 Description.      
@@ -184,7 +184,7 @@ Description.
 ***      
       
 ### TaskBar Settings Tasks (III) Tab      
-![TaskBar Settings Tasks (III) Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_tasks3.png)      
+![TaskBar Settings Tasks (III) Tab](https://github.com/c0ldplasma/gnome-shell-extension-taskbar-content/blob/master/screenshot_tasks3.png)      
       
 **Active Task Background Color & Opacity** Default: OFF      
 Description.      
@@ -211,7 +211,7 @@ Description.
 ***      
       
 ### TaskBar Settings Buttons Tab      
-![TaskBar Settings Buttons Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_buttons.png)      
+![TaskBar Settings Buttons Tab](https://github.com/c0ldplasma/gnome-shell-extension-taskbar-content/blob/master/screenshot_buttons.png)      
       
 **Desktop Button Right Click opens Preferences (this)** Default: ON      
 Description.      
@@ -241,7 +241,7 @@ Description.
 ***      
       
 ### TaskBar Settings Separators Tab      
-![TaskBar Settings Separators Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_separators.png)      
+![TaskBar Settings Separators Tab](https://github.com/c0ldplasma/gnome-shell-extension-taskbar-content/blob/master/screenshot_separators.png)      
       
 **Set the width of Separators to the left and right of TaskBar. This is also available for Tasks Container, Desktop Button, Workspace Button, Appview Button and Favorites** Default: 0 (px)      
 Description.      
@@ -250,13 +250,13 @@ Description.
 ***      
       
 ### TaskBar Settings Preview Tab      
-![TaskBar Settings Preview Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_preview.png)      
+![TaskBar Settings Preview Tab](https://github.com/c0ldplasma/gnome-shell-extension-taskbar-content/blob/master/screenshot_preview.png)      
       
 [Top](#taskbar-settings)      
 ***      
       
 ### TaskBar Settings Misc Tab      
-![TaskBar Settings Misc Tab](https://github.com/zpydr/gnome-shell-extension-taskbar-content/blob/master/screenshot_misc.png)      
+![TaskBar Settings Misc Tab](https://github.com/c0ldplasma/gnome-shell-extension-taskbar-content/blob/master/screenshot_misc.png)      
       
 [Top](#taskbar-settings)      
 ***      
