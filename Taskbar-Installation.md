@@ -35,11 +35,7 @@ _Or Systemwide_:
     
 [GNOME Shell Extensions](#gnome-shell-extensions)    
 [GNOME Shell Extensions Alternative](#gnome-shell-extensions-alternative)    
-[GitHub](#github)    
-[Savannah](#savannah)        
-[Arch Linux User Repository (AUR)](#arch-linux-user-repository-aur)    
-[Debian / Ubuntu Launchpad PPA](#debian--ubuntu-launchpad-ppa)    
-[SourceForge](#sourceforge)    
+[GitHub](#github) 
 ***    
     
 ### [GNOME Shell Extensions](https://extensions.gnome.org/extension/584/taskbar/)    
