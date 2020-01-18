@@ -39,8 +39,8 @@ _Or Systemwide_:
 ***    
     
 ### [GNOME Shell Extensions](https://extensions.gnome.org/extension/2506/taskbar-updated/)    
-##### Install TaskBar Version 58    
-This installs TaskBar for the local user.    
+##### Install TaskBar 2020 Version 58    
+This installs TaskBar 2020 for the local user.    
 Make sure that the "GNOME Shell Integration" plugin (gnome-shell-browser-plugin) is installed and enabled in your browser preferences.    
 Visit [https://extensions.gnome.org/extension/2506/taskbar-updated/](https://extensions.gnome.org/extension/2506/taskbar-updated/) and click the On/Off button on the top right side to install TaskBar 2020. Once installed you can use the On/Off button to enable/disable TaskBar 2020.    
     
@@ -51,8 +51,8 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
 ***    
     
 ### [GNOME Shell Extensions Alternative](https://extensions.gnome.org/extension/2506/taskbar-updated/)    
-##### Install TaskBar Version 58    
-1. Download the TaskBar zip file from [https://extensions.gnome.org/extension-data/TaskBarc0ldplasma.v1.shell-extension.zip](https://extensions.gnome.org/extension-data/TaskBarc0ldplasma.v1.shell-extension.zip)
+##### Install TaskBar 2020 Version 58    
+1. Download the TaskBar 2020 zip file from [https://extensions.gnome.org/extension-data/TaskBarc0ldplasma.v1.shell-extension.zip](https://extensions.gnome.org/extension-data/TaskBarc0ldplasma.v1.shell-extension.zip)
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `wget -O /tmp/taskbar.zip "https://extensions.gnome.org/extension-data/TaskBarc0ldplasma.v1.shell-extension.zip"`    
 
