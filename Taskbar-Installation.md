@@ -51,7 +51,7 @@ Visit [https://extensions.gnome.org/local/](https://extensions.gnome.org/local/)
 ***    
     
 ### [GNOME Shell Extensions Alternative](https://extensions.gnome.org/extension/2506/taskbar-updated/)    
-##### Install TaskBar Version 57    
+##### Install TaskBar Version 58    
 1. Download the TaskBar zip file from [https://extensions.gnome.org/extension-data/TaskBarc0ldplasma.v1.shell-extension.zip](https://extensions.gnome.org/extension-data/TaskBarc0ldplasma.v1.shell-extension.zip)
 _[Terminal](https://help.ubuntu.com/community/UsingTheTerminal)_:    
 `wget -O /tmp/taskbar.zip "https://extensions.gnome.org/extension-data/TaskBarc0ldplasma.v1.shell-extension.zip"`    
