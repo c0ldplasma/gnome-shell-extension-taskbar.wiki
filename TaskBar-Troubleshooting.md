@@ -37,7 +37,7 @@ or
 This might happen for example, when installing from the [GNOME Shell Extensions Website](https://extensions.gnome.org/extension/2506/taskbar-updated/) and from a repository.         
           
 * Verify if TaskBar 2020 is installed at it's latest version.              
-The TaskBar 2020 version can be found at the 'About' tab in the TaskBar 2020 preferences window, or at the bottom of the metadata.json file in the TaskBar@zpydr folder.           
+The TaskBar 2020 version can be found at the 'About' tab in the TaskBar 2020 preferences window, or at the bottom of the metadata.json file in the TaskBar@c0ldplasma folder.           
 [TaskBar Installation Wiki](https://github.com/c0ldplasma/gnome-shell-extension-taskbar/wiki/TaskBar-Installation)         
                   
 * Remove TaskBar 2020 and re-install:        
